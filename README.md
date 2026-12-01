@@ -1,3 +1,15 @@
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-prereg-ledger.svg" alt="prereg-ledger: Public SHA-256 preregistration ledger for study plans and attestations." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/flywheel">The Flywheel</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
+
 # prereg-ledger
 
 A public list of SHA-256 fingerprints for study plans, written down before the results they govern. Each entry in `ATTESTATIONS.md` names a preregistration, gives its hash, and says exactly which bytes the hash covers. Anyone holding the original file can hash it and compare. Anyone can check when an entry first appeared on GitHub.
